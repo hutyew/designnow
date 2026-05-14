@@ -1,0 +1,16 @@
+﻿backend:
+    name: git-gateway
+    branch: main
+
+media_folder: "images"
+public_folder: "images"
+
+collections:
+    - name: "portfolio"
+        label: "Портфолио"
+        folder: "_content/portfolio"
+        create: true
+        fields:
+            - {label: "Название", name: "title", widget: "string"}
+            - {label: "Описание", name: "description", widget: "text"}
+            - {label: "Фото", name: "image", widget: "image"}
